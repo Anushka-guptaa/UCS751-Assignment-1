@@ -1,4 +1,4 @@
-# UCS751: Modeling and Simulation — Assignment 1
+# UCS751: Modeling and Simulation - Assignment 1
 
 **Name:** Anushka Gupta
 
